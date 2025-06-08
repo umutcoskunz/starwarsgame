@@ -1,0 +1,13 @@
+						StarWarsEscape oyununun beta sürümü çıktı!
+
+   Yapmanız ve dikkat edilmesi gerekenler:
+
+1-StarWarsEscape herhangi bir kurulum istemez.Zipte bulunan dosyalar oyunu çalıştırmanız için yeterlidir.
+
+2-Oyunu çalıştırmak için zip klasörünün içindeki dist klasörüne giderek main.exe'yi çalıştırın.
+
+3-Artık tek yapmanız gereken StarWarsEscape'in tadını çıkarmak.
+										
+		
+
+													İYİ OYUNLAR!!

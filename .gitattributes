@@ -5,3 +5,11 @@
 
 # Python dosyalarını ana dil olarak belirt
 *.py linguist-language=Python
+*.txt linguist-detectable=false
+*.md linguist-detectable=false
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+*.js linguist-detectable=false
+
+*.py linguist-language=Python
+

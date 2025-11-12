@@ -1,0 +1,7 @@
+# HTML, CSS ve JS dosyalarını dil analizinden hariç tut
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+*.js linguist-detectable=false
+
+# Python dosyalarını ana dil olarak belirt
+*.py linguist-language=Python

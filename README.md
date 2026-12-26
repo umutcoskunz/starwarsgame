@@ -1,22 +1,34 @@
-# StarWarsEscape 
+# StarWarsEscape
 
-**StarWarsEscape** is a 2D maze-style game built with **Python** and **Pygame**, inspired by the Star Wars universe.  
-Your mission: Escape the maze while being chased by an enemy that uses the Dijkstra algorithm to find the shortest path to you.  
-Move smart, stay ahead, and don’t get caught!
+**A\* (A-star) yol bulma algoritmasının** oyun içinde kullanımına örnek olarak geliştirdiğim, Star Wars temalı bir labirent oyunu. Python ve Pygame ile yazıldı.
 
-## Pathfinding
+Amaç, düşmana yakalanıp canlarını tüketmeden labirentteki kupaya ulaşmak.
 
-The game uses the **Dijkstra algorithm** for intelligent pathfinding.  
-The bot calculates the shortest path in real-time using the map data from a custom.
+## A* nerede kullanılıyor?
 
-## Features
+Sen her hareket ettiğinde düşman, bulunduğu kareden sana giden en kısa yolu A* ile yeniden hesaplar ve o yolda ilerler.
 
-- Custom map loading from text files
-- Grid-based maze system
-- Dijkstra’s algorithm implementation
-- Pygame-based visuals and interactions
-- Star Wars-themed graphics and sounds 
-- Modular code structure
+- Harita, `harita.txt` dosyasından okunan bir ızgaradır. Her kare bir düğümdür.
+- Sezgisel fonksiyon (heuristic) olarak **Manhattan mesafesi** kullanılır: `|x1 - x2| + |y1 - y2|`
+- Sıradaki düğüm, `heapq` ile tutulan öncelik kuyruğundan seçilir. Öncelik, o ana kadarki yol ile kalan tahmini mesafenin toplamıdır.
+- Hedefe varınca yol geriye doğru izlenerek çıkarılır.
 
+Algoritmanın iki sürümü var: biri duvarları engel sayar, diğeri Darth Vader için duvarları yok sayar.
 
+## Karakterler
 
+| Karakter | Rol | Özellik |
+|---|---|---|
+| Luke Skywalker | Oyuncu | 3 canı var, yakalanınca 1 can kaybeder |
+| Master Yoda | Oyuncu | 3 canı var, yakalanınca yarım can kaybeder |
+| Darth Vader | Düşman | Duvarların içinden geçer |
+| Kylo Ren | Düşman | Her hamlede 2 kare ilerler |
+| Stormtrooper | Düşman | Her hamlede 1 kare ilerler |
+
+## Oynamak için (Windows)
+
+Repoyu indir, `dist` klasöründeki `StarWarsEscape.exe` dosyasını çalıştır. Karakterini ok tuşlarıyla yönet.
+
+## Not
+
+Bu repoda oyunun derlenmiş sürümü bulunuyor. Eğitim amaçlı bir hayran projesidir, Lucasfilm veya Disney ile bağlantısı yoktur.

@@ -7,3 +7,5 @@
 
 *.py linguist-language=Python
 setup.py linguist-language=Python
+
+*.toc linguist-detectable=false
